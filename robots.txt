@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alltarikalal-debug.github.io/ory-right-preview/sitemap.xml
